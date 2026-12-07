@@ -97,7 +97,7 @@ author_profile: true
 </details>
 
 ## Working Papers
-**"Communication Costs, Direct Flights and International Trade"** (with <a href="https://www.furusawa.e.u-tokyo.ac.jp/home/" target="_blank" class="coauthor">Taiji Furusawa</a>, <a href="https://pweb.fbe.hku.hk/~sunc/" target="_blank" class="coauthor">Chang Sun</a>, and <a href="http://www.hwtang.com" target="_blank" class="coauthor">Heiwai Tang</a>), conditionally accepted, *Journal of International Economics*, Aug 2026.
+**"Communication Costs, Direct Flights and International Trade"** (with <a href="https://www.furusawa.e.u-tokyo.ac.jp/home/" target="_blank" class="coauthor">Taiji Furusawa</a>, <a href="https://pweb.fbe.hku.hk/~sunc/" target="_blank" class="coauthor">Chang Sun</a>, and <a href="http://www.hwtang.com" target="_blank" class="coauthor">Heiwai Tang</a>), accepted, *Journal of International Economics*, Aug 2026.
 
 <details>
   <summary class="abstract-summary">
